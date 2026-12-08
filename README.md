@@ -45,11 +45,10 @@ Lowest-scoring checks:
 
 - **Latest**: `0.13.0` (2018-05-12)
 - **Last commit**: 2025-04-24
-- **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,860 · **Forks**: 528 · **Open issues**: 261 · **Contributors**: 26
+- **Stars**: 10,880 · **Forks**: 485 · **Open issues**: 261 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -59,24 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 0 | 0 | 1 | 2 | 2 | 1 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [xsv-0.13.0-i686-pc-windows-gnu.zip](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-i686-pc-windows-gnu.zip) | 7.2 MiB | `native/win/x64` |
-| [xsv-0.13.0-i686-pc-windows-msvc.zip](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-i686-pc-windows-msvc.zip) | 724.1 KiB | `native/win/x64` |
-| [xsv-0.13.0-i686-unknown-linux-musl.tar.gz](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-i686-unknown-linux-musl.tar.gz) | 7.1 MiB | `native/linux/x86/musl` |
-| [xsv-0.13.0-x86_64-apple-darwin.tar.gz](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-x86_64-apple-darwin.tar.gz) | 1.1 MiB | `native/darwin/x64` |
-| [xsv-0.13.0-x86_64-pc-windows-gnu.zip](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-x86_64-pc-windows-gnu.zip) | 7.3 MiB | `native/win/x64` |
-| [xsv-0.13.0-x86_64-pc-windows-msvc.zip](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-x86_64-pc-windows-msvc.zip) | 773.9 KiB | `native/win/x64` |
-| [xsv-0.13.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-x86_64-unknown-linux-musl.tar.gz) | 6.8 MiB | `native/linux/x64/musl` |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 0 | 0 | 1 | 2 | 2 | 1 |
 
 ## Improve this data
 
@@ -87,4 +74,4 @@ Install metadata for xsv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:11:08Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:23:38Z._
